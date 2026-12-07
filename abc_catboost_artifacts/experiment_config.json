@@ -1,0 +1,90 @@
+{
+  "method": "Discrete ABC -> CatBoost GPU -> ABC refinement",
+  "search_space": "All permutations of 0..255 (256!)",
+  "seed_list": [
+    42,
+    7,
+    21,
+    88,
+    123
+  ],
+  "optuna": {
+    "abc_trials": 20,
+    "catboost_trials": 25,
+    "abc_best_params": {
+      "colony_size": 24,
+      "limit_trial": 11,
+      "n_swaps": 3
+    },
+    "catboost_best_params": {
+      "bootstrap_type": "Bayesian",
+      "cb_iterations": 700,
+      "cb_depth": 6,
+      "cb_lr": 0.021556714998731644,
+      "cb_l2": 3.248764350463627,
+      "cb_border_count": 128,
+      "cb_leaf_estimation_iterations": 4,
+      "cb_bagging_temperature": 4.95877864623089
+    },
+    "abc_objective": "ABC best-candidate fitness only",
+    "catboost_objective": "CatBoost proposal fitness only"
+  },
+  "iterations": {
+    "abc_optuna_iterations": 25,
+    "pilot_abc_iterations": 30,
+    "final_abc_iterations": 100,
+    "hybrid_refinement_iterations": 50,
+    "catboost_tuning_perturbations": 24,
+    "catboost_final_perturbations": 60
+  },
+  "best_params": {
+    "abc": {
+      "colony_size": 24,
+      "limit_trial": 11,
+      "n_swaps": 3
+    },
+    "catboost": {
+      "bootstrap_type": "Bayesian",
+      "cb_iterations": 700,
+      "cb_depth": 6,
+      "cb_lr": 0.021556714998731644,
+      "cb_l2": 3.248764350463627,
+      "cb_border_count": 128,
+      "cb_leaf_estimation_iterations": 4,
+      "cb_bagging_temperature": 4.95877864623089
+    }
+  },
+  "elite_archive_size": 40,
+  "metric_weights": {
+    "NL": 0.16666666666666666,
+    "SAC": 0.16666666666666666,
+    "BIC_NL": 0.16666666666666666,
+    "BIC_SAC": 0.16666666666666666,
+    "LAP": 0.16666666666666666,
+    "DAP": 0.16666666666666666
+  },
+  "metric_targets": {
+    "NL": 112.0,
+    "SAC": 0.5,
+    "BIC_NL": 112.0,
+    "BIC_SAC": 0.5,
+    "LAP": 0.0625,
+    "DAP": 0.015625
+  },
+  "selected_seed": 21,
+  "selected_stage": "ABC refinement",
+  "elapsed_experiment_seconds": 117.30455994606018,
+  "python_version": "3.13.16",
+  "numpy_version": "2.4.6",
+  "hardware": {
+    "catboost_task_type": "GPU",
+    "catboost_devices": "0",
+    "gpu_name": "Tesla T4",
+    "gpu_memory": "15360 MiB",
+    "catboost_gpu_count": 1,
+    "gpu_smoke_test": "passed",
+    "abc_backend": "CPU (Numba @njit)",
+    "evaluator_backend": "CPU (Numba @njit)"
+  },
+  "catboost_gpu_run_completed": true
+}

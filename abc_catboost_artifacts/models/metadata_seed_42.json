@@ -1,0 +1,39 @@
+{
+  "seed": 42,
+  "model_file": "catboost_seed_42.cbm",
+  "model_type": "CatBoostRegressor",
+  "training_backend": "GPU",
+  "task_type": "GPU",
+  "devices": "0",
+  "gpu_name": "Tesla T4",
+  "parameters": {
+    "iterations": 700,
+    "depth": 6,
+    "learning_rate": 0.021556714998731644,
+    "loss_function": "RMSE",
+    "eval_metric": "RMSE",
+    "random_seed": 42,
+    "verbose": false,
+    "allow_writing_files": false,
+    "l2_leaf_reg": 3.248764350463627,
+    "bootstrap_type": "Bayesian",
+    "border_count": 128,
+    "leaf_estimation_iterations": 4,
+    "task_type": "GPU",
+    "devices": "0",
+    "bagging_temperature": 4.95877864623089
+  },
+  "candidate_fitness": 94.2044890873016,
+  "candidate_metrics": {
+    "NL": 96.0,
+    "SAC": 0.50341796875,
+    "BIC_NL": 100.0,
+    "BIC_SAC": 0.49979073660714285,
+    "LAP": 0.125,
+    "DAP": 0.0390625,
+    "balanced": true,
+    "bijective": true
+  },
+  "final_fitness_after_refinement": 94.70145089285714,
+  "final_origin": "ABC refinement"
+}
