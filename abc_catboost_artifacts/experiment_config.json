@@ -1,0 +1,68 @@
+{
+  "method": "Discrete Artificial Bee Colony + CatBoost GPU reconstruction",
+  "search_space": "All permutations of 0..255 (256!)",
+  "seed_list": [
+    42,
+    7,
+    21,
+    88,
+    123
+  ],
+  "optuna_trials": 45,
+  "optuna_abc_iterations": 25,
+  "final_abc_iterations": 100,
+  "catboost_iterations": 600,
+  "catboost_perturbations": 60,
+  "optuna_catboost_perturbations": 15,
+  "best_params": {
+    "abc": {
+      "colony_size": 30,
+      "limit_trial": 7,
+      "n_swaps": 4
+    },
+    "catboost": {
+      "bootstrap_type": "Bernoulli",
+      "cb_iterations": 600,
+      "cb_depth": 9,
+      "cb_lr": 0.05627106289049094,
+      "cb_l2": 7.746600230115441,
+      "cb_border_count": 254,
+      "cb_leaf_estimation_iterations": 9,
+      "cb_subsample": 0.6332779953329755
+    }
+  },
+  "abc_optuna_trials": 20,
+  "catboost_optuna_trials": 25,
+  "catboost_gpu_run_completed": true,
+  "metric_weights": {
+    "NL": 0.16666666666666666,
+    "SAC": 0.16666666666666666,
+    "BIC_NL": 0.16666666666666666,
+    "BIC_SAC": 0.16666666666666666,
+    "LAP": 0.16666666666666666,
+    "DAP": 0.16666666666666666
+  },
+  "metric_targets": {
+    "NL": 112.0,
+    "SAC": 0.5,
+    "BIC_NL": 112.0,
+    "BIC_SAC": 0.5,
+    "LAP": 0.0625,
+    "DAP": 0.015625
+  },
+  "selected_seed": 42,
+  "selected_stage": "ABC refinement",
+  "elapsed_experiment_seconds": 179.277512550354,
+  "python_version": "3.13.16",
+  "numpy_version": "2.1.3",
+  "hardware": {
+    "catboost_task_type": "GPU",
+    "catboost_devices": "0",
+    "gpu_name": "Tesla T4",
+    "gpu_memory": "15360 MiB",
+    "catboost_gpu_count": 2,
+    "gpu_smoke_test": "passed",
+    "abc_backend": "CPU (Numba @njit)",
+    "cryptographic_evaluator_backend": "CPU (Numba @njit)"
+  }
+}

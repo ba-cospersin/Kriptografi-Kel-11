@@ -1,0 +1,15 @@
+{
+  "status": "completed",
+  "backend": "GPU",
+  "gpu_name": "Tesla T4",
+  "task_type": "GPU",
+  "devices": "0",
+  "models": [
+    "catboost_seed_123.cbm",
+    "catboost_seed_21.cbm",
+    "catboost_seed_42.cbm",
+    "catboost_seed_7.cbm",
+    "catboost_seed_88.cbm"
+  ],
+  "models_count": 5
+}

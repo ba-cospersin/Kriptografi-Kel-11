@@ -1,0 +1,9 @@
+{
+  "plain_entropy": 6.970118,
+  "cipher_preview_entropy": 7.996215,
+  "npcr_percent": 99.6277,
+  "uaci_percent": 33.4787,
+  "decryption_lossless": true,
+  "differential_test_uses_same_key_and_iv": true,
+  "note": "Cipher preview is a visualization of ciphertext bytes reshaped to RGB; it is not a PNG/JPEG ciphertext file."
+}
